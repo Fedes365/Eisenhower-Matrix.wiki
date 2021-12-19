@@ -3,7 +3,10 @@
 ![](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Priority-Matrix.gif)
 
 ## How to:
-**1)** Save the Excel file available here
-Copy the JSON code available [here](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Matrix-Gallery-View).
+**1)** Save the Excel file available [here](https://github.com/Fedes365/Eisenhower-Matrix/raw/main/Eisenhower%20Matrix.xlsx)
 
-... and paste it into the JSON format box "Advanced formatting mode".
+**2)** Create a new list from an Excel file and upload the file you've got in the previous step
+
+**2)** Copy the JSON code available [here](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Matrix-Gallery-View).
+
+**4)** Paste the JSON code into formatting box (Advanced formatting mode).
