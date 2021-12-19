@@ -7,8 +7,12 @@
 
 **2)** Create a new list from Excel and upload the file you've got in the previous step
 
-![](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Create-list-from-Excel.png)
+![](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Create-list-from-Excel.png) ![](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Upload-Excel-file.png)
 
-**2)** Copy the JSON code available [here](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Matrix-Gallery-View).
+**3)** Follow the wizard process to create a new list. Don't setup anything: all the required columns are already available in the Excel file. Just save to create a new list
 
-**4)** Paste the JSON code into formatting box (Advanced formatting mode).
+**4)** Create a new Gallery view
+
+**5)** Copy the JSON code available [here](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Matrix-Gallery-View)
+
+**6)** Paste the JSON code into the view formatting box (Advanced formatting mode).
