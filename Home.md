@@ -18,3 +18,5 @@
 **6)** Format the gallery view that you've just created. Paste the JSON code into the view formatting box (Advanced formatting mode)
 
 ![](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Format-Gallery-view.png)
+
+**7)** You will notice that the task counter above each quadrant shows 7 tasks. That's because all writing boxes are pre-filled with a "zero-width-space" character, used to force the wizard process recognizing all the Excel columns as single line of text. Therefore, before using this tool, click on the "delete all" icons above each quadrant to make it empty.
