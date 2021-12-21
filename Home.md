@@ -15,7 +15,7 @@
 
 **5)** Copy the JSON code available [here](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Matrix-Gallery-View)
 
-**6)** Format the gallery view that you've just created. Paste the JSON code into the view formatting box (Advanced formatting mode)
+**6)** Format the gallery view that you've just created and paste the JSON code into the view formatting box (Advanced formatting mode)
 
 ![](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Format-Gallery-view.png)
 
